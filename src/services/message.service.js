@@ -28,6 +28,7 @@ messageService.sendMessage = async (data) => {
 
 messageService.getMessagesByConversation = async (conversationId) => {
    const messages = await Message.find({ conversationId: conversationId })
+   
     .sort({ createdAt: -1 }) // reverse for infinite scroll
     .limit(20)
     .lean();
