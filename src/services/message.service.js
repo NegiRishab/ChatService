@@ -21,7 +21,7 @@ messageService.sendMessage = async (data) => {
   );
 
   return {
-    message: "Message created successfully",
+    message: "Message created successfully1 ",
   };
 };
 
